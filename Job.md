@@ -24,3 +24,5 @@ Moves a little slowly but attacks strongly than Fencer.
 
 CrackerはFencerと同じように敵に攻撃します。  
 Fencerよりもちょっと遅いけど、そのぶんパワーは強い！
+
+# Archer
