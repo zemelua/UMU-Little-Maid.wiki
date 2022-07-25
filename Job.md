@@ -33,7 +33,7 @@ Fencerよりもちょっと遅いけど、そのぶんパワーは強い！
 If there are any arrow in the maid's inventory, she shoots it with the bow.
 Bow enchantments and arrow potion effects are applied!
 
-メイドさんのインベントリに矢があれば、弓を使ってそれを打ちます。
+メイドさんのインベントリに矢があれば、弓を使ってそれを打ちます。  
 弓のエンチャントや矢のポーション効果も適用されるよ！
 
 # Guard
@@ -55,5 +55,20 @@ She only is able to block attacks and not to hurt the enemies, so you should kil
 Using amethyst magical power, Healer heals owner.  
 It is a good idea to let her have plenty of sugar, as it reduces her own health to heal.
 
-アメジストの不思議な力を使ってご主人様の傷を癒します。
+アメジストの不思議な力を使ってご主人様の傷を癒します。  
 回復するためにメイドさん自身のHPを削るので、お砂糖をたくさん持たせてあげてね！
+
+# Farmer
+**Use item: Hoe**
+
+**使用するアイテム: クワ**
+
+Plants seeds on farmlands around her and harvests the crops that grow.  
+If there is a job site nearby, she will stay around that job site and not follow the owner.
+
+耕地に種を植えたり、育った作物を収穫します。  
+近くに職業ブロックがあると、その周囲に留まり、ご主人様についてこなくなります。
+
+Valid Job site: a composter or a scarecrow (see image below)
+
+職業ブロックとして有効なのはコンポスターかカカシです。
