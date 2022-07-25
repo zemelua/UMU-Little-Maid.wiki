@@ -46,3 +46,14 @@ She only is able to block attacks and not to hurt the enemies, so you should kil
 
 ご主人様の前に移動して盾を構えます。  
 攻撃を防ぐだけで敵をなんとかすることはできないので、メイドさんが守ってくれている間に倒してしまいましょう。
+
+# Healer
+**Use item: Amethyst shard**
+
+**使用するアイテム: アメジストの欠片**
+
+Using amethyst magical power, Healer heals owner.  
+It is a good idea to let her have plenty of sugar, as it reduces her own health to heal.
+
+アメジストの不思議な力を使ってご主人様の傷を癒します。
+回復するためにメイドさん自身のHPを削るので、お砂糖をたくさん持たせてあげてね！
