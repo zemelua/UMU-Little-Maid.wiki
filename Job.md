@@ -35,3 +35,14 @@ Bow enchantments and arrow potion effects are applied!
 
 メイドさんのインベントリに矢があれば、弓を使ってそれを打ちます。
 弓のエンチャントや矢のポーション効果も適用されるよ！
+
+# Guard
+**Use item: Shield**
+
+**使用するアイテム: 盾**
+
+Guard moves to in front of her owner and hold the shield.  
+She only is able to block attacks and not to hurt the enemies, so you should kill the enemies while she guarding you.
+
+ご主人様の前に移動して盾を構えます。  
+攻撃を防ぐだけで敵をなんとかすることはできないので、メイドさんが守ってくれている間に倒してしまいましょう。
