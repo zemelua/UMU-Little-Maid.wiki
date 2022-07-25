@@ -3,4 +3,4 @@
 * Join our discord: https://discord.gg/B6uYQW9Kwg
 
 ***
-Id like to you feature this mod in your videos!
+**  Id like to you feature this mod in your videos!**
