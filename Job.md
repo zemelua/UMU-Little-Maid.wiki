@@ -22,5 +22,5 @@ Fencerになったメイドさんは、周囲の敵を攻撃してくれます�
 Cracker attacks enemies as same as Fencer.  
 Moves a little slowly but attacks strongly than Fencer.
 
-CrackerはFencerと同じように敵に攻撃します。
+CrackerはFencerと同じように敵に攻撃します。  
 Fencerよりもちょっと遅いけど、そのぶんパワーは強い！
