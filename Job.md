@@ -26,3 +26,9 @@ CrackerはFencerと同じように敵に攻撃します。
 Fencerよりもちょっと遅いけど、そのぶんパワーは強い！
 
 # Archer
+**Use item: Bow**
+
+**使用するアイテム: 弓**
+
+If the maid has arrows, she uses bow consuming an arrow.  
+Bow enchantments and arrow effects are applied!
