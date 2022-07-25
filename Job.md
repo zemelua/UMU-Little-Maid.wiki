@@ -30,5 +30,8 @@ Fencerよりもちょっと遅いけど、そのぶんパワーは強い！
 
 **使用するアイテム: 弓**
 
-If the maid has arrows, she uses bow with an arrow consuming.  
-Bow enchantments and arrow effects are applied!
+If there are any arrow in the maid's inventory, she shoots it with the bow.
+Bow enchantments and arrow potion effects are applied!
+
+メイドさんのインベントリに矢があれば、弓を使ってそれを打ちます。
+弓のエンチャントや矢のポーション効果も適用されるよ！
