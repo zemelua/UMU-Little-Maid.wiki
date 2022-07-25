@@ -9,7 +9,18 @@ Jobはメイドさんのメインハンドに持っているアイテムによ�
 **使用するアイテム: 剣**
 
 If the maid is Fencer, she attacks enemies around her with the sword.  
-It is recommended to let her have lots of sugar as she will be attacked back by the enemys.
+It is recommended to let her have lots of sugar as she will be attacked back by the enemies.
 
 Fencerになったメイドさんは、周囲の敵を攻撃してくれます。  
-普通に攻撃し返されるので、お砂糖をたっぷり持たせてあげることをお勧めします！
+普通に攻撃し返されるので、お砂糖をたっぷり持たせてあげてね！
+
+# Cracker
+**Use item: Axe**
+
+**使用するアイテム: 斧**
+
+Cracker attacks enemies as same as Fencer.  
+Moves a little slowly but attacks strongly than Fencer.
+
+CrackerはFencerと同じように敵に攻撃します。
+Fencerよりもちょっと遅いけど、そのぶんパワーは強い！
