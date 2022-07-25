@@ -3,6 +3,5 @@ Job is determined by the item the maid has in her main hand. Depending on the jo
 
 ## Fencer
 **Use item: Sword**
-***
 
 If the maid is Fencer, she attacks enemies around her.
