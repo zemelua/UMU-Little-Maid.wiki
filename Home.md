@@ -1,6 +1,6 @@
 Welcome to the UMU-Little-Maid wiki!
 
-![Sitting Maid](https://github.com/Zemelua/UMU-Little-Maid/wiki/images/maid_sitting.png)
+![Sitting Maid](https://raw.githubusercontent.com/Zemelua/UMU-Little-Maid/wiki/images/maid_sitting.png)
 
 # Encounter
 Unemployed maids spawn naturally in many biomes. Different biomes have different personalities that tend to appear, so if you want to hire a maid with a particular personality, you may want to refer to (CURRENTLY WRITING) and visit that biome.
