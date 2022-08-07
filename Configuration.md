@@ -10,13 +10,13 @@ Just place the files at `data/umu_little_maid/tag` and use it as a normal data p
 * [scarecrow_head.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/blocks/scarecrow_head.json)
 
 ## Items
-* [maid_fencer_tools](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_fencer_tools.json)
-* [maid_cracker_tools](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_cracker_tools.json)
-* [maid_archer_tools](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_archer_tools.json)
-* [maid_guard_tools](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_guard_tools.json)
-* [maid_healer_tools](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_healer_tools.json)
-* [maid_farmer_tools](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_farmer_tools.json)
-* [maid_poseidon_tools](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_poseidon_tools.json)
+* [maid_fencer_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_fencer_tools.json)
+* [maid_cracker_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_cracker_tools.json)
+* [maid_archer_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_archer_tools.json)
+* [maid_guard_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_guard_tools.json)
+* [maid_healer_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_healer_tools.json)
+* [maid_farmer_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_farmer_tools.json)
+* [maid_poseidon_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_poseidon_tools.json)
 
 ## Entity Types
 * [maid_bravery_hostiles.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/entity_types/maid_bravery_hostiles.json)
