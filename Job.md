@@ -4,10 +4,10 @@ Job is determined by the item the maid has in her main hand. Depending on the jo
 Jobはメイドさんのメインハンドに持っているアイテムによって決まります。Jobによってメイドさんの行動が変化します。
 
 # Fencer
-**Use item: Sword**
+**Use item: Sword**  
 **Job site: Smithing Table**
 
-**使用するアイテム: 剣**
+**使用するアイテム: 剣**  
 **職業ブロック: 鍛冶台**
 
 If the maid is Fencer, she attacks enemies around her with the sword.  
@@ -17,10 +17,10 @@ Fencerになったメイドさんは、周囲の敵を攻撃してくれます�
 普通に攻撃し返されるので、お砂糖をたっぷり持たせてあげてね！
 
 # Cracker
-**Use item: Axe**
+**Use item: Axe**  
 **Job site: Smithing Table**
 
-**使用するアイテム: 斧**
+**使用するアイテム: 斧**  
 **職業ブロック: 鍛冶台**
 
 Cracker attacks enemies as same as Fencer.  
@@ -30,10 +30,10 @@ CrackerはFencerと同じように敵に攻撃します。
 Fencerよりもちょっと遅いけど、そのぶんパワーは強い！
 
 # Archer
-**Use item: Bow**
+**Use item: Bow**  
 **Job site: Target Block**
 
-**使用するアイテム: 弓**
+**使用するアイテム: 弓**  
 **職業ブロック: 的ブロック**
 
 If there are any arrow in the maid's inventory, she shoots it with the bow.
@@ -43,10 +43,10 @@ Bow enchantments and arrow potion effects are applied!
 弓のエンチャントや矢のポーション効果も適用されるよ！
 
 # Guard
-**Use item: Shield**
+**Use item: Shield**  
 **Job site: Smithing Table**
 
-**使用するアイテム: 盾**
+**使用するアイテム: 盾**  
 **職業ブロック: 鍛冶台**
 
 Guard moves to in front of her owner and hold the shield.  
@@ -56,10 +56,10 @@ She only is able to block attacks and not to hurt the enemies, so you should kil
 攻撃を防ぐだけで敵をなんとかすることはできないので、メイドさんが守ってくれている間に倒してしまいましょう。
 
 # Healer
-**Use item: Amethyst Shard**
+**Use item: Amethyst Shard**  
 **Job site: Amethyst Block**
 
-**使用するアイテム: アメジストの欠片**
+**使用するアイテム: アメジストの欠片**  
 **職業ブロック: アメジストブロック**
 
 Using amethyst magical power, Healer heals owner.  
@@ -69,10 +69,10 @@ It is a good idea to let her have plenty of sugar, as it reduces her own health 
 回復するためにメイドさん自身のHPを削るので、お砂糖をたくさん持たせてあげてね！
 
 # Farmer
-**Use item: Hoe**
+**Use item: Hoe**  
 **Job site: *Composter / _Scarecrow_*
 
-**使用するアイテム: クワ**
+**使用するアイテム: クワ**  
 **職業ブロック: コンポスター、_カカシ_**
 
 Plants seeds on farmlands around her and harvests the crops that grow.  
@@ -84,10 +84,10 @@ Valid Job site: a composter or a scarecrow (see image below)
 ![Farmer Job sites](https://github.com/Zemelua/UMU-Little-Maid/wiki/images/farmer_job_sites.png)
 
 # Poseidon
-**Use item: Trident**
+**Use item: Trident**  
 **Job site: *Conduit*
 
-**使用するアイテム: トライデント**
+**使用するアイテム: トライデント**  
 **職業ブロック: コンジット**
 
 Throw tridents, rule ocean.  
