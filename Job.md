@@ -5,8 +5,10 @@ Jobはメイドさんのメインハンドに持っているアイテムによ�
 
 # Fencer
 **Use item: Sword**
+**Job site: Smithing Table**
 
 **使用するアイテム: 剣**
+**職業ブロック: 鍛冶台**
 
 If the maid is Fencer, she attacks enemies around her with the sword.  
 It is recommended to let her have lots of sugar as she will be attacked back by the enemies.
@@ -16,8 +18,10 @@ Fencerになったメイドさんは、周囲の敵を攻撃してくれます�
 
 # Cracker
 **Use item: Axe**
+**Job site: Smithing Table**
 
 **使用するアイテム: 斧**
+**職業ブロック: 鍛冶台**
 
 Cracker attacks enemies as same as Fencer.  
 Moves a little slowly but attacks strongly than Fencer.
@@ -27,8 +31,10 @@ Fencerよりもちょっと遅いけど、そのぶんパワーは強い！
 
 # Archer
 **Use item: Bow**
+**Job site: Target Block**
 
 **使用するアイテム: 弓**
+**職業ブロック: 的ブロック**
 
 If there are any arrow in the maid's inventory, she shoots it with the bow.
 Bow enchantments and arrow potion effects are applied!
@@ -38,8 +44,10 @@ Bow enchantments and arrow potion effects are applied!
 
 # Guard
 **Use item: Shield**
+**Job site: Smithing Table**
 
 **使用するアイテム: 盾**
+**職業ブロック: 鍛冶台**
 
 Guard moves to in front of her owner and hold the shield.  
 She only is able to block attacks and not to hurt the enemies, so you should kill the enemies while she guarding you.
@@ -48,9 +56,11 @@ She only is able to block attacks and not to hurt the enemies, so you should kil
 攻撃を防ぐだけで敵をなんとかすることはできないので、メイドさんが守ってくれている間に倒してしまいましょう。
 
 # Healer
-**Use item: Amethyst shard**
+**Use item: Amethyst Shard**
+**Job site: Amethyst Block**
 
 **使用するアイテム: アメジストの欠片**
+**職業ブロック: アメジストブロック**
 
 Using amethyst magical power, Healer heals owner.  
 It is a good idea to let her have plenty of sugar, as it reduces her own health to heal.
@@ -60,15 +70,28 @@ It is a good idea to let her have plenty of sugar, as it reduces her own health 
 
 # Farmer
 **Use item: Hoe**
+**Job site: *Composter / _Scarecrow_*
 
 **使用するアイテム: クワ**
+**職業ブロック: コンポスター、_カカシ_**
 
 Plants seeds on farmlands around her and harvests the crops that grow.  
-If there is a job site nearby, she will stay around that job site and not follow the owner.  
 Valid Job site: a composter or a scarecrow (see image below)
 
 耕地に種を植えたり、育った作物を収穫します。  
-近くに職業ブロックがあると、その周囲に留まり、ご主人様についてこなくなります。
 職業ブロックとして有効なのはコンポスターかカカシです。
 
 ![Farmer Job sites](https://github.com/Zemelua/UMU-Little-Maid/wiki/images/farmer_job_sites.png)
+
+# Poseidon
+**Use item: Trident**
+**Job site: *Conduit*
+
+**使用するアイテム: トライデント**
+**職業ブロック: コンジット**
+
+Throw tridents, rule ocean.  
+She will swim to retrieve the trident she throws herself, but if it is too far away, she will forget about it, so adding Loyalty enchantment is recommanded.
+
+トライデントを投げて、海を統べます。
+投げたトライデントを泳いで取りにいきますが、遠すぎると忘れてしまうので、忠誠のエンチャントをつけておくといいかも。
