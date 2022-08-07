@@ -70,7 +70,7 @@ It is a good idea to let her have plenty of sugar, as it reduces her own health 
 
 # Farmer
 **Use item: Hoe**  
-**Job site: *Composter / _Scarecrow_**
+**Job site: Composter / _Scarecrow_**
 
 **使用するアイテム: クワ**  
 **職業ブロック: コンポスター、_カカシ_**
@@ -85,7 +85,7 @@ Valid Job site: a composter or a scarecrow (see image below)
 
 # Poseidon
 **Use item: Trident**  
-**Job site: *Conduit*
+**Job site: Conduit**
 
 **使用するアイテム: トライデント**  
 **職業ブロック: コンジット**
