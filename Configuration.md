@@ -1,19 +1,21 @@
 # Data
 Lists of some blocks, items, etc. can be customize formatted similar to tags in vanilla data packs.  
-Just place the files at `data/umu_little_maid/tag` and use it as a normal data pack. The following is a list of items that can be set.
+Just place the files at `data/umu_little_maid/tag` and use it as a normal data pack.
 
 いくつかのブロックやアイテムのリストを、バニラのデータパックと同様の形式でカスタマイズできます。  
-`data/umu_little_maid/tag`下にファイルを配置して、通常のデータパックとして使用するだけです。以下は設定できる項目のリストです。
+`data/umu_little_maid/tag`下にファイルを配置して、通常のデータパックとして使用するだけです。
 
 ## Blocks
 ### Harvest Crops
 **Flie: [maid_harvests.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/blocks/maid_harvests.json)**
 
-Farmer harvests the blocks defined in the file. If the block is coded as a crop block, it will not be harvested unless it has grown to maximum.
+Farmer harvests the blocks defined in the file. If the block is coded as a crop block, it will not be harvested unless it has grown to maximum.  
+`Farmer`はこのファイルで定義されたブロックを収穫します。内部で作物ブロックとしてコーディングされているブロックの場合、最大まで成長してから収穫します。
 ### Scarecrow Heads
 **File: [scarecrow_head.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/blocks/scarecrow_head.json)**
 
-Define valid blocks as the top of a scarecrow.
+Define valid blocks as the top of a scarecrow.  
+カカシの一番上として有効なブロックを定義します。
 ## Items
 ### Job Tools
 **Files:**
@@ -25,7 +27,9 @@ Define valid blocks as the top of a scarecrow.
 > **[maid_farmer_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_farmer_tools.json)**  
 > **[maid_poseidon_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_poseidon_tools.json)**
 
-Maids will be on the job according to the items defined in the files. If the same item is set for different jobs, one of the jobs may take precedence over the other. Also, just because an item is defined in the file does not mean that the item you have can be used correctly. For example, Fencer will be able to use a cudgel correctly, but Archer will only be able to stand around with a AK-47.
+Maids will be on the job according to the items defined in the files. If the same item is set for different jobs, one of the jobs may take precedence over the other. Also, just because an item is defined in the file does not mean that the item you have can be used correctly. For example, Fencer may be able to use a cudgel correctly, but Archer will only be able to stand around with a AK-47.  
+メイドさんはこのファイルで定義されたアイテムによって職業を決定します。同一のアイテムを異なる職業道具として設定した場合、どちらかの職業が優先される可能性があります。また、職業道具として定義されているからといって、持っているアイテムを正しく使用できるとは限りません。例えば、`Fencer`は棍棒を振り回すことができるかもしれませんが、`Archer`はAK-47の使い方がわからずに立ち尽くしてしまうでしょう...><
+
 * [maid_contract_foods.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_contract_foods.json)
 * [maid_engage_batons.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_engage_batons.json)
 * [maid_heal_foods.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_heal_foods.json)
