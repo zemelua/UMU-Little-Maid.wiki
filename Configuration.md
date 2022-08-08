@@ -6,8 +6,10 @@ Just place the files at `data/umu_little_maid/tag` and use it as a normal data p
 `data/umu_little_maid/tag`下にファイルを配置して、通常のデータパックとして使用するだけです。以下は設定できる項目のリストです。
 
 ## Blocks
-# Harvest Crops
+### Harvest Crops
 **Flie: [maid_harvests.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/blocks/maid_harvests.json)**
+Farmer harvests the blocks defined in the file. If the block is coded as a crop block, it will not be harvested unless it has grown to maximum.
+### Scarecrow Head
 * [scarecrow_head.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/blocks/scarecrow_head.json)
 
 ## Items
