@@ -1,9 +1,11 @@
 # Data
 Lists of some blocks, items, etc. can be customize formatted similar to tags in vanilla data packs.  
-Just place the files at `data/umu_little_maid/tag` and use it as a normal data pack.
+Just place the files at `data/umu_little_maid/tag` and use it as a normal data pack.  
+Objects from other mods can also be defined (but we cannot guarantee that they will work correctly)
 
 いくつかのブロックやアイテムのリストを、バニラのデータパックと同様の形式でカスタマイズできます。  
-`data/umu_little_maid/tag`下にファイルを配置して、通常のデータパックとして使用するだけです。
+`data/umu_little_maid/tag`下にファイルを配置して、通常のデータパックとして使用するだけです。  
+もちろん他のmodの要素も定義できます！（正しく動作するかはわかりません）
 
 ## Blocks
 ### Harvest Crops
