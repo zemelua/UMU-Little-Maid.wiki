@@ -1,5 +1,5 @@
 # Data
-Lists of some blocks, items, etc. can be customize formatted similar to tags in vanilla data packs.  
+Lists of some blocks, items, etc. can be customize by similar format to tags in vanilla data packs.  
 Just place the files at `data/umu_little_maid/tag` and use it as a normal data pack.  
 Objects from other mods can also be defined (but we cannot guarantee that they will work correctly)
 
