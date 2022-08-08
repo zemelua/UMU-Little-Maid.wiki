@@ -17,12 +17,12 @@ Define valid blocks as the top of a scarecrow.
 ## Items
 ### Job Tools
 **Files:**
-> [maid_fencer_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_fencer_tools.json)
-> [maid_cracker_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_cracker_tools.json)
-> [maid_archer_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_archer_tools.json)
-> [maid_guard_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_guard_tools.json)
-> [maid_healer_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_healer_tools.json)
-> [maid_farmer_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_farmer_tools.json)
+> [maid_fencer_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_fencer_tools.json)  
+> [maid_cracker_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_cracker_tools.json)  
+> [maid_archer_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_archer_tools.json)  
+> [maid_guard_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_guard_tools.json)  
+> [maid_healer_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_healer_tools.json)  
+> [maid_farmer_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_farmer_tools.json)  
 > [maid_poseidon_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_poseidon_tools.json)
 
 * [maid_contract_foods.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_contract_foods.json)
