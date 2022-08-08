@@ -10,19 +10,21 @@ Just place the files at `data/umu_little_maid/tag` and use it as a normal data p
 **Flie: [maid_harvests.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/blocks/maid_harvests.json)**
 
 Farmer harvests the blocks defined in the file. If the block is coded as a crop block, it will not be harvested unless it has grown to maximum.
-### Scarecrow Head
+### Scarecrow Heads
 **File: [scarecrow_head.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/blocks/scarecrow_head.json)**
 
 Define valid blocks as the top of a scarecrow.
-
 ## Items
-* [maid_fencer_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_fencer_tools.json)
-* [maid_cracker_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_cracker_tools.json)
-* [maid_archer_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_archer_tools.json)
-* [maid_guard_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_guard_tools.json)
-* [maid_healer_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_healer_tools.json)
-* [maid_farmer_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_farmer_tools.json)
-* [maid_poseidon_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_poseidon_tools.json)
+### Job Tools
+**Files:**
+> [maid_fencer_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_fencer_tools.json)
+> [maid_cracker_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_cracker_tools.json)
+> [maid_archer_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_archer_tools.json)
+> [maid_guard_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_guard_tools.json)
+> [maid_healer_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_healer_tools.json)
+> [maid_farmer_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_farmer_tools.json)
+> [maid_poseidon_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_poseidon_tools.json)
+
 * [maid_contract_foods.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_contract_foods.json)
 * [maid_engage_batons.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_engage_batons.json)
 * [maid_heal_foods.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_heal_foods.json)
