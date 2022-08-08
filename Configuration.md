@@ -25,6 +25,7 @@ Define valid blocks as the top of a scarecrow.
 > **[maid_farmer_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_farmer_tools.json)**  
 > **[maid_poseidon_tools.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_poseidon_tools.json)**
 
+Maids will be on the job according to the items defined in the files. If the same item is set for different jobs, one of the jobs may take precedence over the other. Also, just because an item is defined in the file does not mean that the item you have can be used correctly. For example, Fencer will be able to use a cudgel correctly, but Archer will only be able to stand around with a AK-47.
 * [maid_contract_foods.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_contract_foods.json)
 * [maid_engage_batons.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_engage_batons.json)
 * [maid_heal_foods.json](https://github.com/Zemelua/UMU-Little-Maid/blob/1.19.1/src/main/resources/data/umu_little_maid/tags/items/maid_heal_foods.json)
