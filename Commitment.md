@@ -1,2 +1,4 @@
 # Introduction
-_currently in writing_
+_Commitment_ is one of the maids parameters. It is an indicator of how much the maid trusts you.
+
+# Build trust with your maid
