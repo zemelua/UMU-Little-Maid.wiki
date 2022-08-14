@@ -95,3 +95,14 @@ She will swim to retrieve the trident she throws herself, but if it is too far a
 
 トライデントを投げて、海を統べます。
 投げたトライデントを泳いで取りにいきますが、遠すぎると忘れてしまうので、忠誠のエンチャントをつけておくといいかも。
+
+# Hunter
+**Use item: Crossbow**  
+**Job site: Target Block**
+
+**使用するアイテム: クロスボウ**  
+**職業ブロック: 的ブロック**
+
+Attack enemies with a crossbow! Blow a goat horn nearby and she will attack wild animals for a while!
+
+クロスボウで敵を攻撃します！近くでヤギの角笛を吹くと、しばらくの間野生の動物を攻撃するようになるよ！
