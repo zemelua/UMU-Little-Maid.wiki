@@ -11,3 +11,8 @@ Unemployed maids spawn naturally in many biomes. Different biomes have different
 Right click with holding a cake your hand, maids can be hired.
 
 ケーキを持ってメイドさんを右クリックすることで雇用できます。
+
+# Interaction
+Right click with holding a feather your hand, maids be ENGAGE mode and stay around a nearest job site.
+
+羽を持ってメイドさんを右クリックすると、従事モードになり、近くの職業ブロックの周りに留まるようになります。
