@@ -1,4 +1,5 @@
-Welcome to the UMU-Little-Maid wiki!
+<details>
+<summary>English</summary>Welcome to the UMU-Little-Maid wiki!
 
 ![Sitting Maid](https://github.com/Zemelua/UMU-Little-Maid/wiki/images/maid_sitting.png)
 
@@ -18,3 +19,4 @@ Right click with holding a cake your hand, maids can be hired.
 Right click with holding a feather your hand, maids be ENGAGE mode and stay around a nearest job site.
 
 羽を持ってメイドさんを右クリックすると、従事モードになり、近くの職業ブロックの周りに留まるようになります。
+</details>
